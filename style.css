@@ -1,0 +1,13 @@
+/*
+Theme Name: Fresh Consultant
+Theme URI: https://github.com/stravsxgood/wordpress
+Author: Ytta
+Description: Tema WordPress untuk situs pelatihan K3 FRESH Consultant (PT Fresh Galang Mandiri). Berisi halaman Program Pelatihan dengan pencarian & filter, halaman Detail Pelatihan dengan kurikulum accordion dan form pendaftaran, serta halaman Pendaftaran multi-step dengan validasi. Data pelatihan dikelola lewat Custom Post Type "Pelatihan" dan pendaftaran yang masuk tersimpan di WP Admin.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: fresh-consultant
+*/
